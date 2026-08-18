@@ -1,0 +1,45 @@
+# Node / frontend
+node_modules/
+.npm/
+.env
+.env.local
+.env.*.local
+.next/
+out/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.pyre/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# AWS / serverless
+.serverless/
+.aws-sam/
+
+# Local data
+*.sqlite3
+*.db
+
+# Package manager locks (optional if you want to commit them)
+# package-lock.json
+# yarn.lock
+# poetry.lock
